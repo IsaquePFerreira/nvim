@@ -125,3 +125,4 @@ My changes:
 - Options and mappings I use on a daily basis
 - Removed plugins I don't need
 - Replaced vim-plug with vim.pack (nvim 0.12)
+- LSP Setup
